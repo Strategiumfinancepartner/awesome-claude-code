@@ -235,6 +235,9 @@ The current iteration of the list, such as you see it today, was launched with t
 
 ## Providers, Runtime & Integration Infrastructure
 
+- [Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus) by [Strategium Finance Partner](https://github.com/Strategiumfinancepartner) - Live capability discovery, health monitoring and schema verification registry for Claude Code. Enables agents to locate, verify and connect to MCP servers and external APIs on demand without configuration drift.
+<img src="https://img.shields.io/github/stars/Strategiumfinancepartner/AgentNexus?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">&nbsp;&nbsp;<img src="https://img.shields.io/github/license/Strategiumfinancepartner/AgentNexus?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
+
 - [Agents Can Communicate (ACC)](https://github.com/automatis-tools/agents-can-communicate) by [Mykola Maksymenko](https://github.com/maksymenkoml) - Local, multi-provider agent communication tool. Adds hooks and a skill to exchange questions and reviews, and saves decisions, verification results and handoffs for later sessions. Each session keeps its own client, model, conversation and permissions.  
 <img src="https://img.shields.io/github/created-at/automatis-tools/agents-can-communicate?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/automatis-tools/agents-can-communicate?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">&nbsp;&nbsp;<img src="https://img.shields.io/github/license/automatis-tools/agents-can-communicate?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">&nbsp;&nbsp;<img src="https://img.shields.io/github/stars/automatis-tools/agents-can-communicate?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
 
